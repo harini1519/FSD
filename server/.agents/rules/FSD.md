@@ -1,23 +1,78 @@
-# FragranceHub - Project Rules
+# Stationery Hub - Project Brief
 
-## 1. Development Approach
-- Work in small, manageable steps.
-- Explain each change in simple language.
-- Do not modify multiple files unnecessarily.
-- Test each feature before moving to the next step.
+## 1. Project Overview
+- Stationery Hub is an online stationery shopping website.
+- It allows users to browse and purchase stationery products.
+- Provides a simple and user-friendly shopping experience.
 
-## 2. API Naming
-- Follow REST API conventions.
-- Use meaningful resource-based endpoint names.
-- Use appropriate HTTP methods such as GET, POST, PUT, PATCH and DELETE.
+## 2. Project Objectives
+- Create an attractive stationery shopping website.
+- Display stationery products with prices and images.
+- Allow users to search and filter products.
+- Provide shopping cart functionality.
+- Make the website responsive and easy to use.
 
-## 3. Data Validation
-- Use Zod to validate incoming data.
-- Return clear validation error messages.
-- Never trust unvalidated user input.
+## 3. Technologies Used
+- Frontend: React.js, HTML, CSS and JavaScript.
+- Build Tool: Vite.
+- Backend: Node.js and Express.js.
+- API: REST API.
 
-## 4. Security
-- Never commit passwords, API keys or secrets.
-- Store sensitive values in environment variables.
-- Keep `.env` out of Git.
-- Use `.env.example` to document required environment variables.
+## 4. Main Features
+- Display stationery products.
+- Search products by name.
+- Filter products by category.
+- Add products to the shopping cart.
+- View selected cart items.
+- Calculate the total price.
+- Remove products from the cart.
+
+## 5. Product Categories
+- Notebooks and Books.
+- Pens and Pencils.
+- Art and Craft Supplies.
+- Office Stationery.
+- School Supplies.
+
+## 6. Frontend Requirements
+- Use React components.
+- Create a clean and attractive user interface.
+- Use a consistent colour theme.
+- Display product cards with images and prices.
+- Provide easy navigation.
+- Support responsive design.
+
+## 7. Backend Requirements
+- Use Node.js and Express.js.
+- Create REST API endpoints.
+- Connect frontend with backend.
+- Handle API requests and responses.
+- Validate incoming data.
+- Return proper error messages.
+
+## 8. Shopping Cart
+- Add selected products to the cart.
+- Display product details and prices.
+- Update product quantities.
+- Calculate the total amount.
+- Allow users to remove products.
+
+## 9. Security
+- Validate user inputs.
+- Handle errors properly.
+- Avoid exposing sensitive information.
+- Follow secure coding practices.
+
+## 10. Expected Outcome
+- A functional online stationery shopping website.
+- Easy product browsing and searching.
+- Smooth shopping cart operations.
+- Proper frontend and backend communication.
+- User-friendly and responsive design.
+
+## 11. Future Enhancements
+- User registration and login.
+- Online payment integration.
+- Order tracking.
+- Wishlist functionality.
+- Admin product management.
